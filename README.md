@@ -1,2 +1,62 @@
 # gamblingtaxcalc
-Free US gambling tax calculator and state-by-state guides. Models the 2026 federal 90% gambling loss cap.
+
+Free US gambling tax calculator and state-by-state guides, live at
+<https://gamblingtaxcalc.com/>
+
+## What it does
+
+- **Calculator** — models the 2026 federal rule that caps the gambling loss
+  deduction at the lesser of 90% of losses or total winnings, and shows the
+  old-rule vs new-rule difference side by side.
+- **2026 rules** — what changed under OBBBA and what it means for a casual
+  gambler.
+- **State guides** — all 50 states. Nine have no income tax; the rest tax
+  winnings but differ sharply on whether losses are deductible.
+- **W-2G / how to report / itemize vs standard** — the supporting paperwork.
+
+## Why the 90% cap matters
+
+Win $10,000 and lose $10,000 in the same year and you still owe federal tax.
+Under the pre-2026 rule the deduction was 100% of losses, so the same year
+produced $0 of taxable gambling income. Under the 2026 rule the deduction is
+$9,000, leaving $1,000 taxable.
+
+## State coverage
+
+State loss-deduction rules are the messy part. Where we could confirm the rule
+from an official source we state it and link the source. Where we could not,
+the page says so instead of guessing. See
+[which states allow a gambling loss deduction](https://gamblingtaxcalc.com/which-states-allow-gambling-loss-deduction.html).
+
+## Embed it
+
+The calculator can be embedded in an iframe:
+
+```html
+<iframe src="https://gamblingtaxcalc.com/calculator.html"
+        width="100%" height="700" frameborder="0"></iframe>
+```
+
+Results are also shareable by URL hash, e.g.
+`https://gamblingtaxcalc.com/#w=10000&l=10000&s=single&r=22&i=yes`
+
+## Structure
+
+Static HTML, one stylesheet, one calculator script. No build step, no
+dependencies.
+
+```
+index.html                  calculator + homepage
+gambling-tax-2026.html      the 2026 federal rules
+gambling-tax-by-state.html  state index
+which-states-allow-gambling-loss-deduction.html
+<state>.html                50 state guides
+calculator.html             embeddable calculator
+css/style.css
+js/calculator.js
+```
+
+## Disclaimer
+
+General information, not tax advice. Tax rules change — confirm the current
+year with the IRS and your state's revenue department before filing.
