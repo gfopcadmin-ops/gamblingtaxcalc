@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gambling Loss Deduction Calculator (embed)</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://gamblingtaxcalc.com/">
+<link rel="stylesheet" href="css/style.css">
+<style>body{margin:0;padding:16px}.calc{margin:0}</style>
+</head>
+<body>
+<section class="calc" data-gambling-calc>
+  <h2>Gambling loss deduction calculator (2026)</h2>
+  <p class="sub">The 2026 rule caps gambling loss deductions at 90%. See what it costs you.</p>
+  <div class="grid2">
+    <div class="field">
+      <label for="gt-winnings">Total winnings (year)</label>
+      <input type="number" id="gt-winnings" value="10000" min="0" step="100" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label for="gt-losses">Total losses (year)</label>
+      <input type="number" id="gt-losses" value="10000" min="0" step="100" inputmode="decimal">
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="field">
+      <label for="gt-status">Filing status</label>
+      <select id="gt-status">
+        <option value="single">Single</option>
+        <option value="mfj">Married filing jointly</option>
+        <option value="hoh">Head of household</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="gt-bracket">Marginal bracket</label>
+      <select id="gt-bracket">
+        <option value="12">12%</option>
+        <option value="22" selected>22%</option>
+        <option value="24">24%</option>
+        <option value="32">32%</option>
+        <option value="35">35%</option>
+        <option value="37">37%</option>
+      </select>
+    </div>
+  </div>
+  <div class="field">
+    <label for="gt-itemize">Do you itemize?</label>
+    <select id="gt-itemize">
+      <option value="yes" selected>Yes — itemize on Schedule A</option>
+      <option value="no">No — standard deduction</option>
+    </select>
+  </div>
+  <div id="gt-out"></div>
+  <p class="gt-note"><a href="https://gamblingtaxcalc.com/">Full calculator and guides &rarr;</a></p>
+</section>
+<script src="js/calculator.js"></script>
+</body>
+</html>
