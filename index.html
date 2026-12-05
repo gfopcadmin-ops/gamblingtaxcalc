@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gambling Loss Deduction Calculator (2026 Rules) — Do You Still Owe Tax?</title>
+<meta name="description" content="Free 2026 calculator: enter your gambling winnings and losses to see what you can deduct. The 2026 rule caps gambling loss deductions at 90%, so breaking even can still leave you owing tax.">
+<link rel="canonical" href="https://gamblingtaxcalc.com/">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Gambling Loss Deduction Calculator (2026)",
+  "url": "https://gamblingtaxcalc.com/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "description": "Estimate your 2026 federal gambling loss deduction and the extra tax caused by the new 90% cap on deductible losses.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How much of my gambling losses can I deduct in 2026?","acceptedAnswer":{"@type":"Answer","text":"For the 2026 tax year, your gambling loss deduction is the lesser of 90% of your gambling losses or your gambling winnings. Before 2026 it was 100% of losses, capped at winnings. The losses are claimed on Schedule A as an itemized deduction, so they only help if you itemize rather than take the standard deduction."}},
+    {"@type":"Question","name":"I won $10,000 and lost $10,000. Do I owe tax?","acceptedAnswer":{"@type":"Answer","text":"Yes. Under the 2026 rule only 90% of your losses count, so you can deduct $9,000 of the $10,000 you lost. That leaves $1,000 of taxable gambling income even though you broke even. At the 22% bracket that is about $220 in federal tax. Under the old 100% rule you would have owed nothing."}},
+    {"@type":"Question","name":"Can I deduct gambling losses without itemizing?","acceptedAnswer":{"@type":"Answer","text":"No. Gambling losses are an itemized deduction reported on Schedule A. If you take the standard deduction (about $15,000 for a single filer in 2026), you cannot deduct gambling losses at all, and you owe tax on your full winnings."}},
+    {"@type":"Question","name":"Does the 90% rule apply to state taxes?","acceptedAnswer":{"@type":"Answer","text":"The 90% cap is a federal rule. State rules vary widely: several states do not allow you to deduct gambling losses at all, and a few have no state income tax. Check your state's rules separately."}},
+    {"@type":"Question","name":"What records do I need to deduct gambling losses?","acceptedAnswer":{"@type":"Answer","text":"The IRS expects a contemporaneous record: a diary or log of your wins and losses, plus supporting documents such as wagering tickets, casino win/loss statements, bank statements, or a W-2G for large wins. Without records, the deduction is difficult to support in an audit."}}
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">gambling<span>tax</span>calc</a>
+    <nav class="top">
+      <a href="/">Calculator</a>
+      <a href="/gambling-tax-2026.html">2026 rules</a>
+      <a href="/itemize-vs-standard-deduction.html">Itemize or not</a>
+      <a href="/w2g-form.html">W-2G</a>
+      <a href="/how-to-report.html">How to report</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow">2026 tax year</span>
+    <h1>Gambling loss deduction calculator</h1>
+    <p class="lede">The 2026 rules capped gambling loss deductions at <strong>90%</strong> of your losses. That means you can win and lose the same amount and still owe tax. Put your numbers in and see what the new rule costs you.</p>
+  </section>
+
+  <section class="calc" data-gambling-calc>
+    <h2>Run your numbers</h2>
+    <p class="sub">Federal estimate. Nothing is stored or sent anywhere — it all runs in your browser.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="gt-winnings">Total gambling winnings (year)</label>
+        <input type="number" id="gt-winnings" value="10000" min="0" step="100" inputmode="decimal">
+        <span class="hint">Everything you won, including cash and W-2G wins.</span>
+      </div>
+      <div class="field">
+        <label for="gt-losses">Total gambling losses (year)</label>
+        <input type="number" id="gt-losses" value="10000" min="0" step="100" inputmode="decimal">
+        <span class="hint">Only losses you can document.</span>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="field">
+        <label for="gt-status">Filing status</label>
+        <select id="gt-status">
+          <option value="single">Single</option>
+          <option value="mfj">Married filing jointly</option>
+          <option value="hoh">Head of household</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="gt-bracket">Your marginal federal bracket</label>
+        <select id="gt-bracket">
+          <option value="12">12%</option>
+          <option value="22" selected>22%</option>
+          <option value="24">24%</option>
+          <option value="32">32%</option>
+          <option value="35">35%</option>
+          <option value="37">37%</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="gt-itemize">Do you itemize deductions?</label>
+      <select id="gt-itemize">
+        <option value="yes" selected>Yes — I itemize on Schedule A</option>
+        <option value="no">No — I take the standard deduction</option>
+      </select>
+      <span class="hint">Gambling losses only count if you itemize. Not sure? <a href="/itemize-vs-standard-deduction.html">Read this first</a>.</span>
+    </div>
+    <div id="gt-out"></div>
+  </section>
+
+  <section>
+    <h2>The rule changed in 2026</h2>
+    <p>For years the rule was simple: you could deduct gambling losses up to the amount of your winnings. Win $10,000, lose $10,000, deduct $10,000, owe tax on nothing. You were only taxed on your net win.</p>
+    <p>Starting with the 2026 tax year, the deduction is the <strong>lesser of 90% of your losses or your winnings</strong>. The same $10,000 win and $10,000 loss now gives you a $9,000 deduction, not $10,000. The remaining $1,000 is taxable even though you broke even.</p>
+    <div class="callout warn">
+      <strong>The part nobody warns you about:</strong> if you broke even for the year, you can still owe tax. A 10% slice of your losses is simply not deductible anymore, and that slice is taxed at your ordinary rate.
+    </div>
+    <p>There is a second 2026 change worth knowing: the threshold for backup withholding and information reporting on gambling winnings rose to <strong>$2,000</strong>. See the <a href="/gambling-tax-2026.html">full 2026 rules page</a> for the details and the official IRS sources.</p>
+  </section>
+
+  <section>
+    <h2>How the math works</h2>
+    <p>The calculator does the same three steps the IRS does:</p>
+    <ol>
+      <li><strong>Deductible losses</strong> = lesser of (90% × your losses) or (your winnings).</li>
+      <li><strong>Taxable gambling income</strong> = your winnings − your deductible losses.</li>
+      <li><strong>Tax</strong> = taxable gambling income × your marginal bracket.</li>
+    </ol>
+    <p>Two things make this more than a subtraction problem. First, the deduction is capped at your winnings, so losses above your winnings never help. Second, losses are an <em>itemized</em> deduction — if you take the standard deduction, step one becomes zero and you owe tax on every dollar you won.</p>
+    <p>The calculator also shows what the old 100% rule would have cost you, so you can see exactly how much of your tax bill is the new 90% cap.</p>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>How much of my gambling losses can I deduct in 2026?</summary>
+        <p>The lesser of 90% of your losses or your winnings. Before 2026 it was 100%, capped at winnings. The losses go on Schedule A, so they only help if you itemize.</p>
+      </details>
+      <details>
+        <summary>I won $10,000 and lost $10,000. Do I owe tax?</summary>
+        <p>Yes. You can deduct $9,000 of the $10,000 you lost, leaving $1,000 taxable. At the 22% bracket that is about $220. Under the old rule you would have owed nothing.</p>
+      </details>
+      <details>
+        <summary>Can I deduct gambling losses without itemizing?</summary>
+        <p>No. They are an itemized deduction. On the standard deduction (about $15,000 for a single filer in 2026) you get no benefit from losses and owe tax on your full winnings.</p>
+      </details>
+      <details>
+        <summary>Does the 90% rule apply to state taxes?</summary>
+        <p>It is a federal rule. States vary — several do not let you deduct gambling losses at all, and a few have no income tax. Check your state separately.</p>
+      </details>
+      <details>
+        <summary>What records do I need?</summary>
+        <p>A contemporaneous log of wins and losses, plus supporting documents: wagering tickets, casino win/loss statements, bank records, or a W-2G for large wins. Without records the deduction is hard to defend.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Keep reading</h2>
+    <div class="related">
+      <a href="/gambling-tax-2026.html">The 2026 gambling tax rules</a>
+      <a href="/itemize-vs-standard-deduction.html">Itemize or take the standard deduction?</a>
+      <a href="/w2g-form.html">What is a W-2G?</a>
+      <a href="/how-to-report.html">How to report winnings and losses</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Free calculator and plain-English guides to US gambling taxes. Estimates are federal only and are not tax advice — talk to a CPA about your situation.</p>
+    <p><a href="/">Calculator</a> · <a href="/gambling-tax-2026.html">2026 rules</a> · <a href="/how-to-report.html">How to report</a> · <a href="/sitemap.xml">Sitemap</a></p>
+  </div>
+</footer>
+
+<script src="js/calculator.js"></script>
+</body>
+</html>
