@@ -1,0 +1,40 @@
+# Gambling Tax Calc
+
+> Free calculator and plain-English guides to US gambling taxes for the 2026 tax year, focused on the new 90% cap on gambling loss deductions.
+
+## What this site answers
+
+- How much of my gambling losses can I deduct in 2026?
+- Do I owe tax if I won and lost the same amount?
+- Can I deduct gambling losses without itemizing?
+- What is a W-2G, and does it change what I owe?
+- How do I report gambling winnings and losses?
+
+## Key facts
+
+- For the 2026 tax year, the gambling loss deduction is the lesser of 90% of your losses or your winnings. Before 2026 it was 100%, capped at winnings.
+- Gambling losses are an itemized deduction reported on Schedule A. If you take the standard deduction (about $15,000 single / $30,000 married filing jointly in 2026), losses give you no tax benefit.
+- Because of the 90% cap, you can win and lose the same amount and still owe tax. Winning $10,000 and losing $10,000 leaves $1,000 taxable.
+- All gambling winnings are taxable income, regardless of amount or whether you received a form.
+- For 2026, the backup withholding and information reporting threshold on gambling winnings increased, starting at $2,000.
+- A W-2G is a reporting document, not a tax bill. The 24% withheld is a prepayment; your real tax depends on your bracket and any loss deduction.
+- State rules differ: several states do not allow gambling loss deductions at all, and a few have no income tax.
+
+## Pages
+
+- [Gambling loss deduction calculator](https://gamblingtaxcalc.com/): enter winnings and losses to see your 2026 deduction, your taxable gambling income, and the extra tax caused by the 90% cap. Compares the old and new rules.
+- [The 2026 gambling tax rules](https://gamblingtaxcalc.com/gambling-tax-2026.html): what changed, worked examples in dollars, and official IRS sources.
+- [Can I deduct gambling losses without itemizing?](https://gamblingtaxcalc.com/itemize-vs-standard-deduction.html): how to decide between itemizing and the standard deduction.
+- [What is a W-2G?](https://gamblingtaxcalc.com/w2g-form.html): when you get one, what it means, and what to keep.
+- [How to report gambling winnings and losses](https://gamblingtaxcalc.com/how-to-report.html): where everything goes on the return, and the records the IRS expects.
+
+## Sources
+
+- IRS Publication 505 — states the 90% limit and the 2026 backup withholding threshold.
+- IRS Publication 529 — miscellaneous deductions including gambling losses.
+- IRS Topic no. 419 — gambling income and losses.
+- Instructions for Forms W-2G and 5754 — reporting and withholding on gambling winnings.
+
+## A note on accuracy
+
+Estimates are federal only and are not tax advice. State rules vary. Verify against the IRS sources above or consult a CPA.
