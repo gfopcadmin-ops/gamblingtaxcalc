@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Fantasy Sports Taxes (2026): Are Entry Fees Deductible?</title>
+<meta name="description" content="The IRS says DFS entry fees are wagering transactions under section 165(d). Here is what that means for deducting them, how the 2026 90% cap hits DFS players, and the reporting thresholds.">
+<link rel="canonical" href="https://gamblingtaxcalc.com/fantasy-sports-taxes.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">gambling<span>tax</span>calc</a>
+    <nav class="top">
+      <a href="/">Calculator</a>
+      <a href="/gambling-tax-2026.html">2026 rules</a>
+      <a href="/itemize-vs-standard-deduction.html">Itemize or not</a>
+      <a href="/w2g-form.html">W-2G</a>
+      <a href="/how-to-report.html">How to report</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow">Daily fantasy sports</span>
+    <h1>Daily fantasy sports taxes</h1>
+    <p class="lede">Good news first: the IRS has said in writing that your DFS entry fees are wagering transactions. That means they are deductible against your prizes — if you itemize, and now only 90% of them.</p>
+  </section>
+
+  <section>
+    <h2>The IRS position on entry fees</h2>
+    <p>Chief Counsel Advice 202042015 (dated September 14, 2020, released October 16, 2020) asked a narrow question: does the amount a DFS player pays to enter a contest count as an amount paid for a wagering transaction under &sect; 165(d)?</p>
+    <blockquote>The amount paid by a daily fantasy sports player to participate in a daily fantasy sports contest constitutes an amount paid for a wagering transaction under &sect; 165(d).</blockquote>
+    <p>The reasoning is worth knowing because it is the argument you would have to make. The IRS said DFS looks like poker and pari-mutuel betting, not like a skill contest: your skill in drafting a lineup has no effect on how your players perform in real games, so chance dominates the outcome. It rejected the "contest of skill" argument as unpersuasive, citing <em>Tschetschot v. Commissioner</em> (poker tournaments are wagering) and <em>Lakhani v. Commissioner</em> (pari-mutuel betting is an event of chance).</p>
+    <p>The advice covers the four standard contest types: head-to-head, cash games, guaranteed prize pools, and 50/50.</p>
+    <div class="callout warn">
+      <strong>One caveat, stated plainly:</strong> the document itself says "This advice may not be used or cited as precedent." It is the IRS's position on the question, not a court ruling or a regulation.
+    </div>
+  </section>
+
+  <section class="calc" data-dfs-calc>
+    <h2>Run your numbers</h2>
+    <p class="sub">Federal estimate. Nothing is stored or sent anywhere — it all runs in your browser.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="dfs-prizes">Total prizes won (year)</label>
+        <input type="number" id="dfs-prizes" value="8000" min="0" step="100" inputmode="decimal">
+        <span class="hint">Everything paid out to you, across all contests.</span>
+      </div>
+      <div class="field">
+        <label for="dfs-fees">Total entry fees paid (year)</label>
+        <input type="number" id="dfs-fees" value="7000" min="0" step="100" inputmode="decimal">
+        <span class="hint">What you paid to enter, before any winnings.</span>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="field">
+        <label for="dfs-bracket">Your marginal federal bracket</label>
+        <select id="dfs-bracket">
+          <option value="12">12%</option>
+          <option value="22" selected>22%</option>
+          <option value="24">24%</option>
+          <option value="32">32%</option>
+          <option value="35">35%</option>
+          <option value="37">37%</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="dfs-itemize">Do you itemize deductions?</label>
+        <select id="dfs-itemize">
+          <option value="yes" selected>Yes — I itemize on Schedule A</option>
+          <option value="no">No — I take the standard deduction</option>
+        </select>
+      </div>
+    </div>
+    <div id="dfs-out"></div>
+  </section>
+
+  <section>
+    <h2>Why DFS players get hit by the 2026 cap</h2>
+    <p>If entry fees are wagering losses, then the 2026 rule applies to you: the deduction is the lesser of <strong>90% of your losses or your winnings</strong>.</p>
+    <p>DFS players feel this harder than casino players. A typical grinder plays a high volume of small contests, so fees and prizes are close to each other. Win $8,000 and pay $7,000 in fees and the old rule left you with $1,000 taxable. The 2026 rule lets you deduct $6,300, leaving $1,700 taxable. Same year, same results, $700 more income.</p>
+    <p>And if you are a losing player — say $8,000 in prizes against $9,000 in fees — you still have taxable income where you used to have none.</p>
+  </section>
+
+  <section>
+    <h2>Reporting thresholds</h2>
+    <p>DraftKings publishes its own thresholds. For sweepstakes, paid pools and lotteries it reports when net winnings are $600 or more and at least 300 times the wager, and withholds 24% when net winnings hit $5,000. Sportsbook, casino table and live dealer games use the same $600 / 300:1 reporting test, with 24% withholding at $5,000 and 300:1 odds.</p>
+    <p>Note the discrepancy: the IRS raised the minimum information-reporting threshold to <strong>$2,000</strong> for payments made in calendar year 2026, but operator help pages still quote the older $600 figure. If you are near the line, check what form you actually received rather than trusting a help article.</p>
+    <p>Not getting a form does not make the prizes tax-free. Report them.</p>
+  </section>
+
+  <section>
+    <h2>Records to keep</h2>
+    <ul>
+      <li>Your full contest history for the year — entry fees and payouts per contest, not just the yearly total.</li>
+      <li>Any 1099-MISC or W-2G the operator sent you.</li>
+      <li>Deposit and withdrawal records, so your totals tie out to your bank.</li>
+    </ul>
+    <p>Contest-level detail matters. A yearly net number will not survive a question about which contests produced which results.</p>
+  </section>
+
+  <section>
+    <h2>Keep reading</h2>
+    <div class="related">
+      <a href="/dfs-tax-forms-and-records.html">DFS tax forms and records</a>
+      <a href="/">Gambling loss deduction calculator</a>
+      <a href="/sweepstakes-casino-taxes.html">Sweepstakes casino taxes</a>
+      <a href="/gambling-tax-2026.html">The 2026 rules</a>
+      <a href="/itemize-vs-standard-deduction.html">Itemize or standard deduction?</a>
+      <a href="/w2g-form.html">What a W-2G actually is</a>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Free calculator and plain-English guides to US gambling taxes. General information, not tax advice. Verify your state's rules with its revenue department.</p>
+    <p><a href="/">Calculator</a> · <a href="/gambling-tax-2026.html">2026 rules</a> · <a href="/gambling-tax-by-state.html">By state</a> · <a href="/sitemap.xml">Sitemap</a></p>
+  </div>
+</footer>
+<script src="js/dfs-calc.js"></script>
+</body>
+</html>
