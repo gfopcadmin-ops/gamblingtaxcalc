@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweepstakes Casino Tax Calculator (embed)</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://gamblingtaxcalc.com/sweepstakes-casino-tax-calculator.html">
+<link rel="stylesheet" href="css/style.css">
+<style>body{margin:0;padding:16px}.calc{margin:0}</style>
+</head>
+<body>
+<section class="calc" data-sweeps-calc>
+    <h2>Sweepstakes casino tax calculator (2026)</h2>
+    <p class="sub">Federal estimate. Runs in your browser &mdash; nothing is stored or sent anywhere.</p>
+    <div class="grid2">
+      <div class="field">
+        <label for="sw-redeemed">Total redeemed for cash or prizes (year)</label>
+        <input type="number" id="sw-redeemed" value="5000" min="0" step="100" inputmode="decimal">
+        <span class="hint">What you actually cashed out, at fair market value.</span>
+      </div>
+      <div class="field">
+        <label for="sw-spent">Total spent on coin bundles / entries (year)</label>
+        <input type="number" id="sw-spent" value="4000" min="0" step="100" inputmode="decimal">
+        <span class="hint">Only what you paid. Free daily coins are not spending.</span>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="field">
+        <label for="sw-treatment">How was it reported?</label>
+        <select id="sw-treatment">
+          <option value="nowager" selected>1099-MISC box 3 &mdash; prize income, no wager</option>
+          <option value="wager">W-2G &mdash; treated as gambling winnings</option>
+        </select>
+        <span class="hint">Check the form. No form? Most social casinos fall in the first bucket.</span>
+      </div>
+      <div class="field">
+        <label for="sw-bracket">Your marginal federal bracket</label>
+        <select id="sw-bracket">
+          <option value="12">12%</option>
+          <option value="22" selected>22%</option>
+          <option value="24">24%</option>
+          <option value="32">32%</option>
+          <option value="35">35%</option>
+          <option value="37">37%</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="sw-itemize">Do you itemize deductions?</label>
+      <select id="sw-itemize">
+        <option value="yes" selected>Yes &mdash; I itemize on Schedule A</option>
+        <option value="no">No &mdash; I take the standard deduction</option>
+      </select>
+    </div>
+    <div id="sw-out"></div>
+    <p class="gt-note">Powered by <a href="https://gamblingtaxcalc.com/sweepstakes-casino-tax-calculator.html">gamblingtaxcalc.com</a> &mdash; full guide and state rules &rarr;</p>
+</section>
+<script src="js/sweepstakes-calc.js"></script>
+</body>
+</html>
